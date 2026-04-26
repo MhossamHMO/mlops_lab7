@@ -1,0 +1,14 @@
+Enter your research request: Tell me about qwen 2.5 7b LLM.
+
+--- Starting Multi-Agent Coordination ---
+USER PROMPT: Tell me about qwen 2.5 7b LLM.
+
+[RESEARCHER]: Searching for technical specs...
+--> SUPERVISOR: Research found. Routing to WRITER.
+OUT: RESEARCH_DATA: Qwen 2.5 7B has 7.6B parameters and a 128k context window.
+
+[WRITER]: Synthesizing research into a summary...
+--> SUPERVISOR: Summary complete. Routing to END.
+OUT: SUMMARY: Qwen 2.5 7B is a state-of-the-art local LLM. Details: RESEARCH_DATA: Qwen 2.5 7B has 7.6B parameters and a 128k context window.
+
+--- Coordination Complete ---
